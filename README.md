@@ -40,7 +40,9 @@ Frames: `base_footprint` → `base_link` → wheels, caster, `camera_link` → `
 ```bash
 ros2 launch my_robot_bringup my_robot_gazebo.launch.xml
 ```
-
+```bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+```
 This starts:
 1. `robot_state_publisher` with the robot description
 2. Gazebo with `test_world.sdf`
