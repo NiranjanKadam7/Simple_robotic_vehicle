@@ -1,4 +1,10 @@
 
+
+https://github.com/user-attachments/assets/d13efa7b-1094-4a24-99d8-0fa0f9cd0422
+
+
+
+
 # Simple_robotic_vehicle: ROS 2 Differential-Drive Robot with Camera
 
 A differential-drive robot (box chassis, two drive wheels, caster) with an RGB camera, described in URDF/Xacro and simulated in **Gazebo** and **RViz**.
