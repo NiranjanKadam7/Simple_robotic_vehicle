@@ -1,6 +1,6 @@
 
 
-https://github.com/user-attachments/assets/d13efa7b-1094-4a24-99d8-0fa0f9cd0422
+
 
 
 
@@ -11,7 +11,9 @@ A differential-drive robot (box chassis, two drive wheels, caster) with an RGB c
 
 <img width="1920" height="1018" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/9abe6dc9-c553-4ae7-aaec-0c9de3f6734e" />
 
-<img width="1920" height="1080" alt="Screenshot (53)" src="https://github.com/user-attachments/assets/1bbdb48f-cfa5-45ca-9490-5663bb6d9e0d" />
+https://github.com/user-attachments/assets/d13efa7b-1094-4a24-99d8-0fa0f9cd0422
+
+
 
 
 
