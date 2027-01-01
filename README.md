@@ -6,9 +6,9 @@
 
 
 
-<img width="1920" height="1018" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/9abe6dc9-c553-4ae7-aaec-0c9de3f6734e" />
 
-https://github.com/user-attachments/assets/d13efa7b-1094-4a24-99d8-0fa0f9cd0422
+
+
 
 
 
@@ -20,7 +20,9 @@ https://github.com/user-attachments/assets/d13efa7b-1094-4a24-99d8-0fa0f9cd0422
 
 A reinforcement learning (RL) agent was trained in simulation to drive the differential-drive robot around a Gazebo world without hitting obstacles. The agent learns only from a 2D lidar and a reward signal. No map and no hand-written avoidance rules are used.
 
-![Trained policy driving in Gazebo]([media/obstacle_avoidance_demo.gif](https://github.com/user-attachments/assets/d13efa7b-1094-4a24-99d8-0fa0f9cd0422))
+https://github.com/user-attachments/assets/d13efa7b-1094-4a24-99d8-0fa0f9cd0422
+<img width="1920" height="1018" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/9abe6dc9-c553-4ae7-aaec-0c9de3f6734e" />
+
 
 ### Overview
 
