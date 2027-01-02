@@ -12,4 +12,4 @@ model = PPO("MlpPolicy", env, verbose=1, device="cpu", ent_coef=0.03)
 try:
     model.learn(total_timesteps=100_000, callback=checkpoint)
 finally:
-    model.save("robot_ppo")   # saved even if you press Ctrl+C
+    model.save("robot_ppo")  
