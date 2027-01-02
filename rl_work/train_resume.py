@@ -12,7 +12,7 @@ files = glob.glob("checkpoints/robot_ppo_*_steps.zip")
 files.sort(key=lambda f: int(re.search(r"_(\d+)_steps", f).group(1)))
 
 model = None
-for f in reversed(files):                 # newest first; skip any broken file
+for f in reversed(files):                
     try:
         model = PPO.load(f, env=env, device="cpu")
         print("Resumed from", f, "at", model.num_timesteps, "steps")
