@@ -90,5 +90,5 @@ class RobotEnv(gym.Env):
              "--timeout", "2000", "--req", req],
             capture_output=True)
         self.steps = 0
-        self._spin(0.5)                                 # wait for fresh sensor data
+        self._spin(0.5)                                 
         return self.scan.copy(), {}
